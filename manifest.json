@@ -1,6 +1,6 @@
 {
-  "version": "1.5.7",
-  "tarball_url": "https://raw.githubusercontent.com/HilmanZy/cici-bot/v1.5.7/cici-bot-v1.5.7.tar.gz",
-  "sha256": "b536c48f2bbac6b9a097587730bc59d076ef3c2c4c68d38c9c8c170c2c6f32aa",
-  "notes": "v1.5.7 (9 Des 2026): /status tampilkan posisi PAPER + PnL mengambang."
+  "version": "1.5.8",
+  "tarball_url": "https://raw.githubusercontent.com/HilmanZy/cici-bot/v1.5.8/cici-bot-v1.5.8.tar.gz",
+  "sha256": "fcc540babe2304bba5bb00aabd4073448702db554a6e996c4c399a9b73e16b36",
+  "notes": "v1.5.8 (9 Des 2026): News & Funding Gate — blokir entry 2 jam sebelum s.d. 30 mnt sesudah FOMC/CPI/NFP; blokir LONG kalau funding > +0,05%, SHORT kalau funding < -0,05%; fail-open kalau fetch funding gagal. Entry manual tidak kena gate."
 }
