@@ -1,6 +1,6 @@
 {
-  "version": "1.5.6",
-  "tarball_url": "https://raw.githubusercontent.com/HilmanZy/cici-bot/v1.5.6/cici-bot-v1.5.6.tar.gz",
-  "sha256": "b79baff6ab14511500c77d60daf2099c73f123740424dffac563ab2aad6f93d9",
-  "notes": "cici-bot v1.5.6: REKAP HARIAN TELEGRAM 21:30 WIB (PnL, winrate, per-bucket, saldo, total kumulatif dry-run). Release: https://github.com/HilmanZy/cici-bot/releases/tag/v1.5.6"
+  "version": "1.5.7",
+  "tarball_url": "https://raw.githubusercontent.com/HilmanZy/cici-bot/v1.5.7/cici-bot-v1.5.7.tar.gz",
+  "sha256": "b536c48f2bbac6b9a097587730bc59d076ef3c2c4c68d38c9c8c170c2c6f32aa",
+  "notes": "v1.5.7 (9 Des 2026): /status tampilkan posisi PAPER + PnL mengambang."
 }
