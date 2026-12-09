@@ -1,6 +1,6 @@
 {
   "version": "1.5.9",
   "tarball_url": "https://raw.githubusercontent.com/HilmanZy/cici-bot/v1.5.9/cici-bot-v1.5.9.tar.gz",
-  "sha256": "45c6fbabfe40396ab9d589e93c5e88f29a4478666c59df36dbe0546d6bd4ea35",
+  "sha256": "c5c700adf2b32eb74014c7535f2e88e2ff23539ee4063bdf4530fa4f04fd5e8c",
   "notes": "v1.5.9 (9 Des 2026): Stall DOKUMEN disamakan ke KODE (kode tidak diubah; 1 candle 15m tutup di sisi salah garis 50% = TP-secukupnya ~1 menit, bukan 2 candle) + SMART-VETO (failed-breakout boleh bypass veto daily 2%; bukti n=3: +$6,12) + cek manifest 5 menit (dulu 1 jam; update sedetik setelah publish)."
 }
