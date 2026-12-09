@@ -1,6 +1,1 @@
-{
-  "version": "1.5.9",
-  "tarball_url": "https://raw.githubusercontent.com/HilmanZy/cici-bot/v1.5.9/cici-bot-v1.5.9.tar.gz",
-  "sha256": "c5c700adf2b32eb74014c7535f2e88e2ff23539ee4063bdf4530fa4f04fd5e8c",
-  "notes": "v1.5.9 (9 Des 2026): Stall DOKUMEN disamakan ke KODE (kode tidak diubah; 1 candle 15m tutup di sisi salah garis 50% = TP-secukupnya ~1 menit, bukan 2 candle) + SMART-VETO (failed-breakout boleh bypass veto daily 2%; bukti n=3: +$6,12) + cek manifest 5 menit (dulu 1 jam; update sedetik setelah publish)."
-}
+{"notes":"v1.5.10 (10 Des 2026): Format pesan Telegram dirapikan — baris berlabel, blok dipisah, posisi pakai bullet (GAS, PAPER, /status, REKAP, TP/SL close, TP-secukupnya, SL_NEAR, TREND_FLIP, ringkasan scan). TANPA buang informasi, TANPA ubah logika/gerbang/SL/TP/angka.","sha256":"f488a828da328c46b64f6d986116d6644bdc4e6179618bad9eafbe560ec41e89","tarball_url":"https://raw.githubusercontent.com/HilmanZy/cici-bot/v1.5.10/cici-bot-v1.5.10.tar.gz","version":"1.5.10"}
